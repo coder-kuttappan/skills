@@ -8,7 +8,7 @@ Each skill is a folder under `skills/` with a `SKILL.md` file. It follows the [A
 
 | Skill | What it does |
 |---|---|
-| *(coming soon)* | |
+| [renegotiate-home-loan](skills/renegotiate-home-loan/SKILL.md) | Get a lower interest rate on an existing Indian home loan: benchmark your rate, pick the right request, draft the emails, track paperwork, escalate if it stalls. |
 
 ## How to use
 
