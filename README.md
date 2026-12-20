@@ -8,11 +8,11 @@ Each skill is a folder under `skills/` with a `SKILL.md` file. It follows the [A
 
 | Skill | What it does |
 |---|---|
-| [renegotiate-home-loan](skills/renegotiate-home-loan/SKILL.md) | Get a lower interest rate on an existing Indian home loan: benchmark your rate, pick the right request, draft the emails, track paperwork, escalate if it stalls. |
+| [renegotiate-home-loan](skills/renegotiate-home-loan/SKILL.md) | Get a lower interest rate on an existing Indian home loan: escalate to the nodal officer, keep every piece of evidence in one thread, and follow through on the paperwork. [**Download for Claude (.zip)**](https://github.com/coder-kuttappan/skills/releases/latest/download/renegotiate-home-loan.zip) |
 
 ## How to use
 
-- **Claude (app or claude.ai):** zip the skill folder (the folder itself, named like the skill) and upload it. Follow Anthropic's guide: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+- **Claude (app or claude.ai):** download the skill's zip from the table above (or from [Releases](https://github.com/coder-kuttappan/skills/releases)) and upload it as it is. Don't unzip it, and don't use GitHub's green "Download ZIP" button, because that zips the whole repo in a layout Claude won't accept. Follow Anthropic's guide: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 - **Claude Code:** copy the skill folder into `~/.claude/skills/` (or `.claude/skills/` in a project).
 - **ChatGPT or others:** open `SKILL.md`, copy everything, and paste it into custom instructions or at the start of a chat.
 
