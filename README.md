@@ -9,6 +9,7 @@ Each skill is a folder under `skills/` with a `SKILL.md` file. It follows the [A
 | Skill | What it does |
 |---|---|
 | [renegotiate-home-loan](skills/renegotiate-home-loan/SKILL.md) | Get a lower interest rate on an existing Indian home loan: escalate to the nodal officer, keep every piece of evidence in one thread, and follow through on the paperwork. [**Download for Claude (.zip)**](https://github.com/coder-kuttappan/skills/releases/latest/download/renegotiate-home-loan.zip) |
+| [before-i-buy](skills/before-i-buy/SKILL.md) | A skeptical second opinion before you buy something: it forms its own view before hearing your case, flags the biases at play (hyperfocus, research as justification, lifestyle fantasy), then gives a verdict from "buy it" to "hard no". [**Download for Claude (.zip)**](https://github.com/coder-kuttappan/skills/releases/latest/download/before-i-buy.zip) |
 
 ## How to use
 
